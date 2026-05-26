@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>10</order>
+        <role display_value="x_2054772_git_in_0.admin" name="x_2054772_git_in_0.admin">f8d4961e3b4587106f9ff9c643e45a2b</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-26 16:51:42</sys_created_on>
+        <sys_id>b1d4d61e3b4587106f9ff9c643e45a5c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>f8d4961e3b4587106f9ff9c643e45a2b</sys_name>
+        <sys_package display_value="Git Integration App" source="x_2054772_git_in_0">c8c4161e3b4587106f9ff9c643e45a97</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Git Integration App">c8c4161e3b4587106f9ff9c643e45a97</sys_scope>
+        <sys_update_name>sys_embedded_help_role_b1d4d61e3b4587106f9ff9c643e45a5c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-26 16:51:42</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>
